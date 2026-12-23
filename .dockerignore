@@ -1,0 +1,44 @@
+# Version control and CI
+.git
+.gitignore
+.gitattributes
+.github
+
+# Docker files
+Dockerfile*
+.dockerignore
+docker-compose*.yml
+compose*.yaml
+
+# Python artifacts
+**/__pycache__
+**/*.py[cod]
+**/*.egg-info
+.venv
+venv
+env
+build
+dist
+
+# Test and tool caches
+.pytest_cache
+.mypy_cache
+.ruff_cache
+.coverage
+htmlcov
+tests
+
+# Secrets and local config
+**/.env
+**/.env.*
+**/*.pem
+**/*.key
+
+# Editors, OS, docs, logs
+.vscode
+.idea
+.claude
+.DS_Store
+Thumbs.db
+*.md
+*.log
